@@ -1,0 +1,7 @@
+README.md
+setup.py
+fault__detect.egg-info/PKG-INFO
+fault__detect.egg-info/SOURCES.txt
+fault__detect.egg-info/dependency_links.txt
+fault__detect.egg-info/top_level.txt
+src/__init__.py
